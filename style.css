@@ -6,23 +6,27 @@
 }
 
 body{
-    justify-items: center;
-    background-color: rgb(160, 144, 126);
-  
+    background-color: rgb(101, 38, 133);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;     
 }
 
 .container{
     display: flex;
     flex-direction: column;
-    margin: 100px;
+    justify-content: center;
+    align-items: center;  
     padding: 40px;
-    background-color: rgb(172, 128, 204);
-    border: 3px solid;  
+    background-color:  rgb(84, 52, 101);
+    box-shadow: 2px 3px 5px rgb(37, 32, 132);
     width: 700px;
     max-width: 100%;
-    
 }
 .meaning-container{
+    color: rgb(243, 208, 208);
+    font-size: 30px;
     display: none;
 
 }
@@ -30,7 +34,7 @@ h1{
     padding: 20px;
     font-weight: bold;
     font-size: 50px; 
-    color: rgb(44, 48, 48);
+    color: rgb(123, 142, 142);
 }
 input{
     font-size: 1.6rem;
